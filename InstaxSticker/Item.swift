@@ -11,8 +11,10 @@ import SwiftData
 @Model
 final class Item {
     var timestamp: Date
-    
-    init(timestamp: Date) {
+    var imageData: Data
+
+    init(timestamp: Date = Date(), imageData: Data) {
         self.timestamp = timestamp
+        self.imageData = imageData
     }
 }
